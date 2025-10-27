@@ -1,0 +1,33 @@
+#include <iostream>
+#include <cmath>  
+using namespace std;
+
+double distance(double x1, double y1, double x2, double y2) {
+    return sqrt(pow(x2 - x1, 2) + pow(y2 - y1, 2));
+}
+
+int main() {
+    double x1, y1;  
+    double x2, y2;  
+
+    cout << "Masukkan koordinat pusat lingkaran (x1,y1): ";
+    cin >> x1 >> y1;
+
+    cout << "Masukkan koordinat titik pada lingkaran (x2,y2): ";
+    cin >> x2 >> y2;
+
+    double radius = distance(x1, y1, x2, y2);
+
+    double diameter = 2 * radius;
+    double circumference = 2 * M_PI * radius;
+    double area = M_PI * pow(radius, 2);
+
+    cout << fixed;
+    cout.precision(2);
+    cout << "Radius: " << radius << endl;
+    cout << "Diameter: " << diameter << endl;
+    cout << "circumference:"<<circumference<<endl;
+    cout << "area:" << area << endl;
+
+    return 0;
+}
